@@ -1,0 +1,65 @@
+{
+  "cells": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "walls": {
+    "AB": [
+      "A",
+      "B"
+    ],
+    "BC": [
+      "B",
+      "C"
+    ],
+    "CD": [
+      "C",
+      "D"
+    ]
+  },
+  "facilities": {
+    "signA": [
+      "A"
+    ],
+    "signBC": [
+      "B",
+      "C"
+    ],
+    "signD": [
+      "D"
+    ],
+    "airN": [
+      "A",
+      "B"
+    ],
+    "airS": [
+      "C",
+      "D"
+    ]
+  },
+  "wall_buffer_min": 12,
+  "initial": {
+    "AB": "closed",
+    "BC": "closed",
+    "CD": "closed"
+  },
+  "layouts": {
+    "split": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "pair": [
+      "A+B",
+      "C",
+      "D"
+    ],
+    "big": [
+      "A+B+C",
+      "D"
+    ]
+  }
+}

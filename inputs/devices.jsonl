@@ -1,0 +1,18 @@
+{"received": 0, "kind": "reserve", "source": "sales", "data": {"id": "breakfast", "cells": ["A"], "start": 0, "end": 48}}
+{"received": 1, "kind": "reserve", "source": "sales", "data": {"id": "talk", "cells": ["A", "B"], "start": 76, "end": 110, "layout": "pair"}}
+{"received": 2, "kind": "reserve", "source": "sales", "data": {"id": "tutor", "cells": ["D"], "start": 61, "end": 140}}
+{"received": 3, "kind": "reserve", "source": "sales", "data": {"id": "expo", "cells": ["A", "B", "C"], "start": 100, "end": 180, "layout": "big"}}
+{"received": 40, "kind": "change", "source": "desk", "data": {"id": "move23", "layout": "pair", "for": "talk"}}
+{"received": 47, "kind": "occupancy", "source": "steward", "data": {"cell": "A", "people": 11, "observed": 47}}
+{"received": 50, "kind": "occupancy", "source": "steward", "data": {"cell": "A", "people": 0, "observed": 50}}
+{"received": 53, "kind": "wall_ack", "source": "AB", "data": {"move": "move23", "boot": 4, "seq": 8, "accepted": true}}
+{"received": 55, "kind": "wall_observation", "source": "BC", "data": {"boot": 2, "seq": 11, "position": "closed", "locked": true, "observed": 55}}
+{"received": 58, "kind": "facility_applied", "source": "signA", "data": {"move": "move23", "layout": "pair", "gen": 5}}
+{"received": 59, "kind": "cancel", "source": "desk", "data": {"move": "move23"}}
+{"received": 60, "kind": "wall_observation", "source": "AB", "data": {"boot": 4, "seq": 7, "position": "closed", "locked": true, "observed": 51}}
+{"received": 62, "kind": "wall_observation", "source": "AB", "data": {"boot": 4, "seq": 9, "position": "open", "locked": false, "observed": 61}}
+{"received": 64, "kind": "facility_applied", "source": "airN", "data": {"move": "move23", "layout": "pair", "gen": 4}}
+{"received": 65, "kind": "wall_observation", "source": "CD", "data": {"boot": 1, "seq": 22, "position": "closed", "locked": true, "observed": 65}}
+{"received": 72, "kind": "wall_observation", "source": "AB", "data": {"boot": 4, "seq": 11, "position": "closed", "locked": true, "observed": 72}}
+{"received": 75, "kind": "facility_applied", "source": "signA", "data": {"move": "restore23", "layout": "split", "gen": 6}}
+{"received": 76, "kind": "facility_applied", "source": "airN", "data": {"move": "restore23", "layout": "split", "gen": 6}}
